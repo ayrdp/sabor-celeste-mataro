@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sabor Celeste · Pizzería uruguaya para llevar en Mataró</title>
+<meta name="description" content="Pizza en placa, fainá, milanesas y empanadas para llevar en Ronda de la Cerdanya, 54 (Mataró). Elige en la carta y envía tu pedido por WhatsApp en 3 toques.">
+<meta name="theme-color" content="#78b0df">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sabor Celeste · Pizzería uruguaya para llevar en Mataró">
+<meta property="og:description" content="Elige en la carta, pon tu nombre y la hora, y el pedido llega por WhatsApp. Ronda de la Cerdanya, 54.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,700;0,800;0,900;1,400&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sol" viewBox="0 0 40 40">
+    <g fill="currentColor" style="stroke: var(--sol-borde); stroke-width: 1.1; stroke-linejoin: round">
+      <circle cx="20" cy="20" r="8.2"/>
+      <path d="M20 0l2.2 8h-4.4zM20 40l-2.2-8h4.4zM0 20l8-2.2v4.4zM40 20l-8 2.2v-4.4zM5.9 5.9l7.2 4.1-3.1 3.1zM34.1 34.1l-7.2-4.1 3.1-3.1zM34.1 5.9l-4.1 7.2-3.1-3.1zM5.9 34.1l4.1-7.2 3.1 3.1z"/>
+      <path d="M27.6 1.5l-2.4 7.7-2.6-1.1zM12.4 38.5l2.4-7.7 2.6 1.1zM38.5 27.6l-7.7-2.4 1.1-2.6zM1.5 12.4l7.7 2.4-1.1 2.6zM12.4 1.5l5 6.4-2.6 1.1zM27.6 38.5l-5-6.4 2.6-1.1zM38.5 12.4l-6.4 5-1.1-2.6zM1.5 27.6l6.4-5 1.1 2.6z" opacity=".85"/>
+    </g>
+  </symbol>
+</svg>
+
+<a class="saltar skip" href="#carta">Ir a la carta</a>
+
+<header class="cab">
+  <a class="cab-marca" href="#inicio" aria-label="Sabor Celeste, inicio">
+    <img src="img/logo.png" width="44" height="44" alt="Logo de Sabor Celeste: sol, horno y franjas celestes">
+  </a>
+  <nav class="cab-nav" aria-label="Secciones">
+    <a href="#carta">Carta</a>
+    <a href="#horario">Horario</a>
+    <a href="#mapa">Cómo llegar</a>
+  </nav>
+  <a class="cab-tel" href="tel:+34931802981"><span class="cab-tel-et">Llamar</span> <span class="cab-tel-n">931 802 981</span></a>
+</header>
+
+<main id="inicio">
+  <section class="portada" aria-labelledby="titulo">
+    <p class="portada-intro">Pizzería uruguaya en Mataró <span class="portada-dir">Ronda de la Cerdanya, 54</span></p>
+    <h1 class="portada-titulo" id="titulo"><span>Sabor</span> <span>Celeste</span></h1>
+    <p class="sello sello--movil" aria-hidden="true"><svg><use href="#sol"/></svg><span>Solo para<br>llevar</span></p>
+    <div class="portada-pie">
+      <p class="portada-lead"><strong>Pedido para llevar por WhatsApp en 3 toques.</strong> Elige en la carta, pon tu nombre y la hora, y el pedido nos llega escrito.</p>
+      <ul class="portada-datos">
+        <li class="estado" data-estado>Horario de hoy</li>
+        <li>5,0 en Google · 55 reseñas</li>
+      </ul>
+      <figure class="portada-foto">
+        <p class="sello sello--foto" aria-hidden="true"><svg><use href="#sol"/></svg><span>Solo para<br>llevar</span></p>
+        <img src="img/pizza-en-caja-ancha.webp" width="640" height="400" alt="Pizza en placa de Sabor Celeste cortada en porciones dentro de su caja para llevar">
+      </figure>
+    </div>
+  </section>
+
+  <section class="pedido" id="carta" aria-labelledby="carta-titulo">
+    <div class="carta">
+      <div class="carta-cab">
+        <h2 id="carta-titulo">La carta</h2>
+        <div class="carta-meta">
+          <p class="carta-fecha" data-fecha>Para llevar</p>
+          <p class="leyenda"><svg aria-hidden="true"><use href="#sol"/></svg> Receta uruguaya</p>
+        </div>
+      </div>
+      <nav class="indice" aria-label="Secciones de la carta" data-indice></nav>
+      <div data-carta></div>
+      <noscript><p class="sin-js">Para pedir, escríbenos al WhatsApp 640 758 623 o llama al 931 802 981.</p></noscript>
+    </div>
+
+    <aside class="comanda" id="comanda" aria-labelledby="comanda-titulo" data-comanda>
+      <div class="comanda-barra">
+        <button class="comanda-cerrar" type="button" data-cerrar>Seguir eligiendo</button>
+      </div>
+      <div class="ticket">
+        <div class="ticket-cab">
+          <p class="ticket-marca">SABOR CELESTE</p>
+          <p>Ronda Cerdanya 54 · Mataró</p>
+          <h2 id="comanda-titulo">Pedido para llevar</h2>
+          <p data-ticket-fecha></p>
+        </div>
+        <ul class="ticket-lineas" data-lineas aria-live="polite"></ul>
+        <p class="ticket-vacio" data-vacio>Toca + en un plato para empezar.</p>
+        <p class="ticket-total"><span>TOTAL</span> <span data-total>0,00 €</span></p>
+        <div class="ticket-campos">
+          <label for="f-nombre">Nombre para la recogida</label>
+          <input id="f-nombre" name="nombre" type="text" autocomplete="given-name" maxlength="40" placeholder="Tu nombre" data-nombre>
+          <label for="f-hora">Hora de recogida</label>
+          <select id="f-hora" name="hora" data-hora></select>
+          <label for="f-nota">Nota <span>(opcional)</span></label>
+          <textarea id="f-nota" name="nota" rows="2" maxlength="160" placeholder="Sin cebolla, cortada en 8…" data-nota></textarea>
+        </div>
+        <p class="ticket-aviso" data-aviso role="alert"></p>
+        <a class="enviar" href="https://wa.me/34640758623" target="_blank" rel="noopener" data-enviar>Enviar pedido por WhatsApp</a>
+        <p class="ticket-pie">Te lo preparamos para la hora que elijas.<br>Precios de la carta, a confirmar.</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="horno" aria-labelledby="horno-titulo">
+    <div class="horno-foto">
+      <figure>
+        <img src="img/pizza-mati.webp" width="640" height="480" loading="lazy" alt="Pizza Mati de Sabor Celeste con jamón del país, tomate en rodajas, olivas negras y queso de cabra, vista desde arriba">
+        <figcaption>Pizza Mati · 13,70 €</figcaption>
+      </figure>
+      <figure>
+        <img src="img/pizza-bacon.webp" width="640" height="480" loading="lazy" alt="Pizza de bacon de Sabor Celeste en placa, vista desde arriba">
+        <figcaption>Pizza de Bacon · 11,20 €</figcaption>
+      </figure>
+    </div>
+    <div class="horno-texto">
+      <h2 id="horno-titulo">5,0 en Google, con 55 reseñas</h2>
+      <blockquote class="resena">
+        <p>“También he llamado a la media hora porque me había olvidado la bebida y sin problema me la han añadido.”</p>
+        <footer>Nina</footer>
+      </blockquote>
+      <blockquote class="resena">
+        <p>“La milanesa viene con dos salsas y dos panes !! Genia detalle.”</p>
+        <footer>Diego</footer>
+      </blockquote>
+      <blockquote class="resena">
+        <p>“Pedimos diferentes platos para probar entre dos personas y fueron porciones muy generosas.”</p>
+        <footer>Mauro</footer>
+      </blockquote>
+    </div>
+    <div class="navidad">
+      <h2>Encargos de Navidad</h2>
+      <p>Cochinillo a la leña y pierna de cordero al horno, para el 24 y el 31 de diciembre. Se encargan por WhatsApp y vuelan.</p>
+      <a class="boton-linea" href="https://wa.me/34640758623?text=Hola%2C%20quiero%20encargar%20para%20Navidad%3A%20" target="_blank" rel="noopener">Encargar por WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="donde" id="horario" aria-labelledby="donde-titulo">
+    <div class="donde-texto">
+      <h2 id="donde-titulo">Recoger en<br>Ronda de la Cerdanya, 54</h2>
+      <p class="donde-dir">08303 Mataró, Barcelona</p>
+      <p class="donde-tel"><a href="tel:+34931802981">931 802 981</a> <span>teléfono</span></p>
+      <p class="donde-tel"><a href="https://wa.me/34640758623" target="_blank" rel="noopener">640 758 623</a> <span>WhatsApp</span></p>
+      <table class="horario">
+        <caption>Horario</caption>
+        <tbody>
+          <tr data-dias="1,2,3,4,5"><th scope="row">Lunes a viernes</th><td>19:00 – 23:30</td></tr>
+          <tr data-dias="6,0"><th scope="row">Sábado y domingo</th><td>12:30 – 16:00<br>19:00 – 23:30</td></tr>
+        </tbody>
+      </table>
+      <a class="boton-linea oscuro" href="https://www.google.com/maps/dir/?api=1&destination=Sabor%20Celeste%2C%20Ronda%20de%20la%20Cerdanya%2054%2C%2008303%20Matar%C3%B3" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+    <div class="donde-mapa" id="mapa">
+      <iframe title="Mapa: Sabor Celeste en Ronda de la Cerdanya, 54, Mataró" src="https://maps.google.com/maps?q=Sabor%20Celeste%2C%20Ronda%20de%20la%20Cerdanya%2054%2C%2008303%20Matar%C3%B3&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <img src="img/logo.png" width="56" height="56" alt="" loading="lazy">
+  <p><strong>Sabor Celeste</strong> · Pizzería uruguaya · Solo para llevar<br>Ronda de la Cerdanya, 54 · 08303 Mataró</p>
+  <p><a href="https://www.instagram.com/saborcelestemataro/" target="_blank" rel="noopener">Instagram @saborcelestemataro</a></p>
+</footer>
+
+<div class="barra" data-barra>
+  <a class="barra-llamar" href="tel:+34931802981">Llamar</a>
+  <a class="barra-wa" href="https://wa.me/34640758623?text=Hola%2C%20quiero%20hacer%20un%20pedido%20para%20llevar%3A%20" target="_blank" rel="noopener" data-barra-wa>WhatsApp</a>
+  <button class="barra-pedido" type="button" data-abrir hidden><span>Ver pedido</span> <span class="barra-n" data-barra-n>0</span> <span data-barra-total>0,00 €</span></button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="carta.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
